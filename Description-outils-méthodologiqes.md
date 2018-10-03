@@ -14,3 +14,9 @@ Le troisième sprint contiendra l’intégration complète de l’apprentissage.
 # Outils
 ## Outils de développement : Android natif
 Nous avons décidé de créer une application android notamment à cause de la simplicité d’accès, d’une part à la connexion automatique à un compte google et d’une autre part à la localisation GPS.
+## Outils de déploiement et APIs
+Liste des différentes API à notre disposition
+- [**Directions API - Google (probable)**](https://developers.google.com/maps/documentation/directions/start) (200$ d’utilisation gratuite par mois)
+- [**Calendar API - Google**](https://developers.google.com/calendar/) (gratuit)
+- [Traffic API - Bing](https://msdn.microsoft.com/en-us/library/hh441725) (Gratuit)
+- [Firebase](https://firebase.google.com/) (gestion base de donnée utilisateur, notifications etc…)
