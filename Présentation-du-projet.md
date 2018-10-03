@@ -79,4 +79,4 @@ Dans un second temps, l’application apprendrait d’elle même quelle modalit�
   
 
 ## Diagramme
-![](https://lh4.googleusercontent.com/kK0ETGDGjouQXJiIJrsydSqRxTpRsZIWcLzHgaj9-HuMtlIu41HaQItx4zQ8bneBgW6PP0sVoyKHsdQADgyemTMOrhCcN9c6gZwaCw0Dz-7Ye0NvF7xOZVLc4TwBpWce3DgPxKxG)
+![](http://s1.bild.me/bilder/110417/1521210ELIM_diagram_1_.png)
