@@ -3,12 +3,6 @@
 
 **Idée :** Fournir une application qui permet à l’utilisateur de le prévenir de quand partir de sa position ou son domicile pour ses événements de son agenda tout en prenant en compte le trafic.
 
-#### Ressources potentielles
-- [Directions API - Google](https://developers.google.com/maps/documentation/directions/start) (200$ d’utilisation gratuite par mois)
-- [Calendar API - Google](https://developers.google.com/calendar/) (gratuit)
-- [Traffic API - Bing](https://msdn.microsoft.com/en-us/library/hh441725) (Gratuit)
-- [Firebase](https://firebase.google.com/) (gestion base de donnée utilisateur, notifications etc…)
-
   
 
 ## Description Scénarios/Usages
