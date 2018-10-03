@@ -10,3 +10,7 @@ Le second sprint aura pour but d’introduire l’apprentissage (collecte de don
 
 ## Sprint 3
 Le troisième sprint contiendra l’intégration complète de l’apprentissage.
+
+# Outils
+## Outils de développement : Android natif
+Nous avons décidé de créer une application android notamment à cause de la simplicité d’accès, d’une part à la connexion automatique à un compte google et d’une autre part à la localisation GPS.
