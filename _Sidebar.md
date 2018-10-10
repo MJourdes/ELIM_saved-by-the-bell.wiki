@@ -5,4 +5,6 @@
 
 [**Description de l'architecture**](https://github.com/MJourdes/ELIM_saved-by-the-bell/wiki/Description-architecture)
 
+[**Description de l'architecture**](https://github.com/MJourdes/ELIM_saved-by-the-bell/wiki/Mod%C3%A8le-de-d%C3%A9ploiement)
+
 [**Description outils méthodologiqes**](https://github.com/MJourdes/ELIM_saved-by-the-bell/wiki/Description-outils-m%C3%A9thodologiqes)
