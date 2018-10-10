@@ -1,5 +1,8 @@
 # Description architecture (fonctionnelle):
 
+## Diagramme de flux de données
+![](http://s1.bild.me/bilder/110417/7238340ELIM_diagram_1_.png)
+
 ## 1 - Collecte d’infos
 L’application aidant l’utilisateur à se déplacer efficacement en fonction de son emploi du temps et de sa position, une connexion au compte google de l’usagers est nécessaire. En effet le but est de récupérer les différents rendez-vous pour que l’application puisse automatiquement émettre une notification.
 
