@@ -23,7 +23,7 @@ Ajout de features
 * Moyennes sur les valeurs récupérées (2 par 2, 3 par 3, 5 par 5, total)
 
 ## 3 - Retour d’infos vers l’usager
-L’usager va recevoir des notifications via son téléphone. Cette dernière lui permettra de savoir quel rendez-vous est imminent et le temps qu’il lui reste avant de se mettre en route. Pour avoir plus d’informations, il suffit de cliquer sur la notification pour pouvoir récupérer en plus des informations précédentes :
+L’usager va recevoir des notifications via son téléphone. L'application lui permettra de savoir quel rendez-vous est imminent et le temps qu’il lui reste avant de se mettre en route. Pour avoir plus d’informations, il suffit de cliquer sur la notification pour pouvoir récupérer en plus des informations précédentes :
 -   Les différents moyens de locomotion
 -   Les temps de trajet pour chaque moyen de locomotion
 -   Le moyen de locomotion suggéré
