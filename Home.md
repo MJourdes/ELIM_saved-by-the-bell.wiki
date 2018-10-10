@@ -6,3 +6,11 @@ Sauvé par le gong est une application qui permet à l’utilisateur de le prév
 * BEROUK Zaki, IHM
 * GONNIN Thibaut, IAM
 * JOURDES Marc, IHM
+
+Liens vers les autres pages du wiki : 
+
+[**Description du projet**](https://github.com/MJourdes/ELIM_saved-by-the-bell/wiki/Présentation-du-projet)
+
+[**Description de l'architecture**](https://github.com/MJourdes/ELIM_saved-by-the-bell/wiki/Description-architecture)
+
+[**Description outils méthodologiqes**](https://github.com/MJourdes/ELIM_saved-by-the-bell/wiki/Description-outils-m%C3%A9thodologiqes)
