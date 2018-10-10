@@ -1,9 +1,5 @@
 # Description architecture (fonctionnelle):
 
-# Diagramme de composant
-
-![](http://s1.bild.me/bilder/110417/5374343composant.png)
-
 ## 1 - Collecte d’infos
 L’application aidant l’utilisateur à se déplacer efficacement en fonction de son emploi du temps et de sa position, une connexion au compte google de l’usagers est nécessaire. En effet le but est de récupérer les différents rendez-vous pour que l’application puisse automatiquement émettre une notification.
 
