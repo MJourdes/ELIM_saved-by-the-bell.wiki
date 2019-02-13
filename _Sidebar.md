@@ -13,4 +13,4 @@
 
 [**Sprint 2 revision**](https://github.com/MJourdes/ELIM_saved-by-the-bell/wiki/Sprint-2-revision)
 
-[**Sprint 2 revision**](https://github.com/MJourdes/ELIM_saved-by-the-bell/wiki/Sprint-3-revision)
+[**Sprint 3 revision**](https://github.com/MJourdes/ELIM_saved-by-the-bell/wiki/Sprint-3-revision)
