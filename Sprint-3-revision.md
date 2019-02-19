@@ -26,3 +26,27 @@ node-red
 5. créer la table à l'aide de l'input "CREATE"
 
 ![node-red flow](https://image.noelshack.com/fichiers/2019/08/2/1550606633-capture-d-ecran-de-2019-02-19-21-03-29.png)
+
+## Machine Learning (Algorthime SVM)
+
+Durant ce sprint nous avons également travaillé sur l'algorithme de machine learning [Support-Vector Machine](https://en.wikipedia.org/wiki/Support-vector_machine).
+Nous avons implémenté cette algorithme avec le framework [TensorFlow](https://www.tensorflow.org/).
+
+### Chargement des données
+
+Avant de débuter l'apprentissage, le programme doit récupérer les données dans les fichiers d'enregistrements.
+
+Lors de notre essai, nous avions 3853 échantillons récupérés en marchant ou en voiture.
+
+La première étape consiste à séparer les labels _walking_, _driving_ et _biking_ du reste des variables _Ax_, _Ay_, _Az_, _Gx_, _Gy_, _Gz_
+
+<a href="http://s1.bild.me/bilder/110417/46197122019-02-19_18h41_58.png" target="_blank"><img src="http://s1.bild.me/bilder/110417/thumb_46197122019-02-19_18h41_58.png" border="1"></a>
+
+### Apprentissage
+
+Pour l'apprentissage, on va entraîner l'algorithme par paquets de données est ensuite chercher à minimiser l'erreur.
+Nous obtenons les résultats suivants:
+
+<a href="http://s1.bild.me/bilder/110417/71578522019-02-19_18h42_04.png" target="_blank"><img src="http://s1.bild.me/bilder/110417/thumb_71578522019-02-19_18h42_04.png" border="1"></a>
+
+<a href="http://s1.bild.me/bilder/110417/93620902019-02-19_18h42_07.png" target="_blank"><img src="http://s1.bild.me/bilder/110417/thumb_93620902019-02-19_18h42_07.png" border="1"></a>
