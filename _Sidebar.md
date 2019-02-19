@@ -9,8 +9,8 @@
 
 [**Description outils méthodologiqes**](https://github.com/MJourdes/ELIM_saved-by-the-bell/wiki/Description-outils-m%C3%A9thodologiqes)
 
-[**Sprint 1 revision**](https://github.com/MJourdes/ELIM_saved-by-the-bell/wiki/Sprint-1)
+[**Sprint 1**](https://github.com/MJourdes/ELIM_saved-by-the-bell/wiki/Sprint-1)
 
-[**Sprint 2 revision**](https://github.com/MJourdes/ELIM_saved-by-the-bell/wiki/Sprint-2)
+[**Sprint 2**](https://github.com/MJourdes/ELIM_saved-by-the-bell/wiki/Sprint-2)
 
 [**Sprint 3 revision**](https://github.com/MJourdes/ELIM_saved-by-the-bell/wiki/Sprint-3-revision)
