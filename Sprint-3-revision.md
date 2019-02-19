@@ -15,4 +15,4 @@ Pour mettre en place le serveur, il vous faut suivre les étapes suivantes.
 ```
 4. créer la table à l'aide de l'input "CREATE"
 
-![node-red flow](https://image.noelshack.com/2019-08-2-1550606633-capture-d-ecran-de-2019-02-19-21-03-29.png)
+![node-red flow](https://image.noelshack.com/fichiers/2019/08/2/1550606633-capture-d-ecran-de-2019-02-19-21-03-29.png)
