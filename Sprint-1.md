@@ -1,6 +1,6 @@
 # Sprint 1 
 
-L'objectif du sprint 1 est l'implémentation du *M*inimum *V*iable *P*roduct. 
+L'objectif du sprint 1 est l'implémentation du **M**inimum **V**iable **P**roduct. 
 Pour notre MVP nous voulons mettre en place le système prenant en compte le cas le plus simple possible d’utilisation. Le but est de proposer à l’utilisateur de se connecter via son compte google pour pouvoir récupérer son agenda. Une fois connecté, l’application récupère les données utiles à son fonctionnement et les met à jour une fois toutes les 12h. 
 Pour ce MVP on part du principe que l’utilisateur utilise forcément une voiture et qu’il part directement de sa position GPS (pas besoin de se déplacer à pied jusqu’à sa voiture). La notification est alors envoyé lorsque l’utilisateur doit partir pour arriver exactement à l’heure.
 
