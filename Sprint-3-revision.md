@@ -44,8 +44,7 @@ La première étape consiste à séparer les labels _walking_, _driving_ et _bik
 
 ### Apprentissage
 
-Pour l'apprentissage, on va entraîner l'algorithme par paquets de données est ensuite chercher à minimiser l'erreur.
-Nous obtenons les résultats suivants:
+L'algorithme d'entraînement va entraîner le modèle paquet par paquet en essayant de minimiser l'erreur à chaque étape. Dans notre exemple nous avons réalisé 150 époques avec des paquets de 50 échantillons aléatoires. Nous obtenons les résultats suivants : 
 
 ## Précision
 <img src="http://s1.bild.me/bilder/110417/71578522019-02-19_18h42_04.png" border="1">
