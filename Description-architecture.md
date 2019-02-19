@@ -10,7 +10,7 @@ L’application devra pouvoir traiter la position GPS de l’utilisateur pour po
 
 D’autres informations intéressantes peuvent être collectées pour la partie apprentissage : durée théorique du trajet et durée réelle mesurée, détection des pauses prolongées, positions GPS empruntées pour savoir si l’itinéraire court a été emprunté.
 
-## 2 - Stockage et traitements (Alglib, services in the cloud)
+## 2 - Stockage et traitements (Services in the cloud)
 Le stockage des données utilisateurs peut se faire directement sur l’appareil (on peut envisager également d’utiliser une solution comme firebase pour gérer ces données).
 
 Pour le traitement, on aurait un apprentissage supervisé en amont qui va prendre les données sur le déplacement de l’utilisateur (accéléromètre). Les labels utilisés sont les différentes modalités (voiture, vélo, à pied). L’objectif est de pouvoir intégrer dans l’équation le temps de de trajet de l’utilisateur de chez lui jusqu’à sa voiture. De cette manière on peut diminuer le risque de retard de l’usager.  
