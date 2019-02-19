@@ -7,14 +7,14 @@ Nous avons créé une nouvelle vue qui permet de choisir le moyen de transport u
 
 |Capteur         | Valeur       | Unité  |
 |----------------|--------------|--------|
-|Accéléromètre   | [Ax, Ay, Az] |$m/s^2$ |
-|Gyroscope       | [Gx, Gy, Gz] |$rad/s$ |
+|Accéléromètre   | [Ax, Ay, Az] |m/s^2   |
+|Gyroscope       | [Gx, Gy, Gz] |rad/s   |
 
 Le fichier obtenu en sortie ressemble à ça (cf. capture d'écran ci-dessous), le fichier est formaté de la sorte : 
+
 `Moyen de transport, Ax, Ay, Az, Gx, Gy, Gz` 
 
 ![Sortie de la collecte des données](https://image.noelshack.com/fichiers/2019/08/2/1550597235-2019-02-19-18h02-50.png)
-
 
 ## Collecte des données
 
